@@ -23,6 +23,7 @@ const Header = () => {
           <div className="hidden md:flex md:items-center md:space-x-8">
             <a href="#" className="text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium">Individuals</a>
             <a href="#" className="text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium">Businesses</a>
+            <a href="#" className="text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium">Institutions</a>
             <a href="#" className="text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium">Developers</a>
             <a href="#" className="text-gray-700 hover:text-gray-900 px-3 py-2 text-sm font-medium">Company</a>
           </div>
@@ -56,6 +57,7 @@ const Header = () => {
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 border-t border-gray-200">
               <a href="#" className="text-gray-700 hover:text-gray-900 block px-3 py-2 text-base font-medium">Individuals</a>
               <a href="#" className="text-gray-700 hover:text-gray-900 block px-3 py-2 text-base font-medium">Businesses</a>
+              <a href="#" className="text-gray-700 hover:text-gray-900 block px-3 py-2 text-base font-medium">Institutions</a>
               <a href="#" className="text-gray-700 hover:text-gray-900 block px-3 py-2 text-base font-medium">Developers</a>
               <a href="#" className="text-gray-700 hover:text-gray-900 block px-3 py-2 text-base font-medium">Company</a>
               <div className="pt-4 pb-3 space-y-1">

@@ -9,10 +9,10 @@ interface Crypto {
 const cryptocurrencies: Crypto[] = [
   { name: 'Bitcoin', symbol: 'BTC', price: '$43,245.67', change: '+2.34%', changePositive: true },
   { name: 'Ethereum', symbol: 'ETH', price: '$2,456.78', change: '+1.89%', changePositive: true },
-  { name: 'Dogecoin', symbol: 'DOGE', price: '$0.089', change: '+5.23%', changePositive: true },
+  { name: 'Tether', symbol: 'USDT', price: '$1.00', change: '+0.01%', changePositive: true },
+  { name: 'XRP', symbol: 'XRP', price: '$0.62', change: '+3.45%', changePositive: true },
+  { name: 'BNB', symbol: 'BNB', price: '$315.23', change: '+1.23%', changePositive: true },
   { name: 'Solana', symbol: 'SOL', price: '$98.45', change: '-0.45%', changePositive: false },
-  { name: 'Cardano', symbol: 'ADA', price: '$0.52', change: '+3.12%', changePositive: true },
-  { name: 'Polygon', symbol: 'MATIC', price: '$0.89', change: '+1.67%', changePositive: true },
 ];
 
 const CryptoShowcase = () => {
@@ -24,7 +24,7 @@ const CryptoShowcase = () => {
             Explore crypto like Bitcoin, Ethereum, and Dogecoin
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Discover 200+ cryptocurrencies available on Coinbase
+            Simply and securely buy, sell, and manage hundreds of cryptocurrencies.
           </p>
         </div>
 
@@ -64,7 +64,7 @@ const CryptoShowcase = () => {
             href="#"
             className="inline-flex items-center text-coinbase-blue hover:text-blue-600 font-semibold"
           >
-            View all assets
+            See more assets
             <svg className="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
             </svg>
